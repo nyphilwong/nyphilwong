@@ -1,6 +1,6 @@
 ### 
 * 👋 Hi, I'm Phillip
-* 👨‍💻 I work at the intersection of DS + DE
+* 👨‍💻 I work on DS + ML
 * 🌱 Currently building some random projects
 * 📫 More details @ [phillip-wong.com](http://phillip-wong.com)
 <!--
